@@ -1,0 +1,40 @@
+Finish Task : readed the artical about the "How to Submit Your Assignment"
+
+Step 1: Finish Your Assignment
+    Complete all tasks as per the project requirements.
+    Review your code/files to ensure everything works correctly.
+
+Step 2: Upload Your Work
+    You can submit your work using one of the following methods:
+
+    1. Google Drive
+        Upload your project folder to Google Drive.
+        Right-click → Get Link.
+        Set access to “Anyone with the link – Viewer”.
+        Copy the link.
+    2. GitHub Repository
+        Push your code to a GitHub repository.
+        Make sure the repository is set to Public.
+        Copy the repository link.
+        
+Note : I prefer GitHub Repository
+
+Form Submition Link : https://docs.google.com/forms/d/e/1FAIpQLScXD7mp3IAAvSwEMxyweqUsRcBug_QbnV1uvC31fTFX9m7gCA/viewform
+
+
+Enter your Full Name : Abhishek Kumar
+Email ID : abhishekkumarkyp@gmail.ocm
+Select the Batch Name : MERN-Weekend-17
+Enter your Mentor Name : Vikas Thakur
+Select the correct Assignment Name : How to Submit Your Assignment
+
+Step 4: Confirm Submission
+
+    Check that the link opens without login.
+    Review your details.
+    Click Submit.
+    Important Notes
+    Only one valid link (Google Drive or GitHub) is accepted.
+    Links must be public and accessible.
+    Resubmissions are only allowed if permitted by the instructor.
+    ✅ Once submitted, your work will be queued for review.
