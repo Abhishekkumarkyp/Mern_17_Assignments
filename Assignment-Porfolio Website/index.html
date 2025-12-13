@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Abhishek Kumar | Senior Software Engineer — Frontend</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--  added : Bootstrap CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!--  added : external extra css -->
+  <link
+    href="./styles.css"
+    rel="stylesheet"
+  >
+
+
+
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">Abhishek.dev</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#impact">Impact</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO / HOME -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h1>Hi, I'm Abhishek Kumar</h1>
+          <p>
+            Senior Software Engineer — Frontend with 3+ years of experience building
+            scalable, high-performance UIs across fintech and ed-tech.
+          </p>
+          <p class="hero-subtext">
+            Vue 3 · Quasar · PrimeVue · React · Ionic/Capacitor · Mobile-first UI · Performance optimization
+          </p>
+
+          <div class="mt-3">
+            <a href="#projects" class="btn btn-light btn-lg mt-2 me-2">View Projects</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg mt-2">Contact Me</a>
+          </div>
+
+          <div class="mt-3 small-link">
+            <span class="me-3">Noida, India</span>
+            <a class="text-white-50 me-3" href="https://testbuddy.org.in" target="_blank" rel="noreferrer">testbuddy.org.in</a>
+            <a class="text-white-50" href="https://linkedin.com/in/abhishek-kumar-kyp" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="col-lg-4 offset-lg-2 d-flex justify-content-center">
+          <!-- Replace this placeholder with <img src="your-photo.jpg" ...> later -->
+          <div class="profile-image-wrapper">
+            Abhishek Kumar<br>
+            Frontend Lead
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="py-5">
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <h2>About Me</h2>
+        <p class="section-subtitle">Frontend-focused engineer with leadership and product delivery experience.</p>
+
+        <div class="row g-4">
+          <div class="col-md-7">
+            <p>
+              Frontend-focused Software Engineer with 3+ years of experience building scalable,
+              high-performance UIs across fintech and ed-tech. Strong in Vue 3, Quasar, PrimeVue,
+              React, Ionic/Capacitor, with emphasis on reusable component systems, performance optimization,
+              and mobile-first design.
+            </p>
+            <p>
+              At BitsFlow Technologies, I lead frontend development for multiple enterprise modules
+              (CollApp, LegalApp, Repo, LMS, Finfinity, CASFlow, Rules Flow). I enjoy building clean UI
+              architecture, robust tables/forms/charts, and dashboards that help teams make faster decisions.
+            </p>
+            <p class="mb-0">
+              Education: <strong>B.Tech (Mechanical & Automation)</strong>, GGSIPU, Delhi (2015–2019)
+            </p>
+          </div>
+
+          <div class="col-md-5">
+            <div class="bg-white border rounded-3 p-3 shadow-sm">
+              <h6 class="mb-3 text-uppercase text-muted">Experience Snapshot</h6>
+
+              <div class="journey-item">
+                <div><strong>Senior Software Engineer (Frontend Lead)</strong></div>
+                <div class="text-muted">BitsFlow Technologies · Noida · May 2022 – Present</div>
+              </div>
+
+              <div class="journey-item">
+                Led reusable UI libraries (Vue 3 + Quasar + PrimeVue) → reduced dev effort by <strong>40%</strong>.
+              </div>
+
+              <div class="journey-item">
+                Built Command Center dashboards with Google Maps tracking <strong>1k+</strong> field users.
+              </div>
+
+              <div class="journey-item">
+                Proposed and delivered performance upgrades → <strong>30%</strong> faster page loads.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-5" style="background-color: var(--bg-soft);">
+      <div class="container">
+        <h2>Skills</h2>
+        <p class="section-subtitle">Tech stack I actively work with.</p>
+
+        <div class="text-center skills-badges">
+          <!-- Frontend -->
+          <span class="badge bg-primary">Vue 3</span>
+          <span class="badge bg-primary">Quasar</span>
+          <span class="badge bg-primary">PrimeVue</span>
+          <span class="badge bg-primary">React</span>
+          <span class="badge bg-primary">Ionic / Capacitor</span>
+          <span class="badge bg-primary">JavaScript</span>
+          <span class="badge bg-primary">TypeScript</span>
+          <span class="badge bg-primary">HTML</span>
+          <span class="badge bg-primary">CSS</span>
+
+          <!-- Backend -->
+          <span class="badge bg-dark">Python</span>
+          <span class="badge bg-dark">Django</span>
+          <span class="badge bg-dark">Flask</span>
+          <span class="badge bg-dark">Node.js</span>
+
+          <!-- UI/UX -->
+          <span class="badge bg-secondary">Tailwind</span>
+          <span class="badge bg-secondary">Vuetify</span>
+          <span class="badge bg-secondary">GSAP Animations</span>
+          <span class="badge bg-secondary">Accessibility (a11y)</span>
+          <span class="badge bg-secondary">Figma</span>
+
+          <!-- Testing / Tooling -->
+          <span class="badge bg-info text-dark">Jest</span>
+          <span class="badge bg-info text-dark">Cypress</span>
+          <span class="badge bg-info text-dark">Vite</span>
+          <span class="badge bg-info text-dark">Webpack</span>
+          <span class="badge bg-info text-dark">Git</span>
+          <span class="badge bg-info text-dark">Docker</span>
+
+          <!-- Other -->
+          <span class="badge bg-light text-dark border">REST APIs</span>
+          <span class="badge bg-light text-dark border">Google Maps API</span>
+          <span class="badge bg-light text-dark border">PostgreSQL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-5">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section-subtitle">Selected work from fintech + ed-tech products.</p>
+
+        <div class="row mt-3 g-4">
+          <!-- Project 1 -->
+          <div class="col-md-4">
+            <article class="card project-card h-100">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Test Buddy — AI-Powered Ed-Tech</h5>
+                <p class="card-text">
+                  AI-driven platform with quizzes, rewards, and role-based dashboards.
+                  Built with Vue 3/Quasar, PrimeVue, Django REST, FastAPI (Gemini).
+                </p>
+                <div class="mt-auto">
+                  <span class="badge bg-light text-dark border me-1">Vue 3</span>
+                  <span class="badge bg-light text-dark border me-1">Quasar</span>
+                  <span class="badge bg-light text-dark border">FastAPI</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-md-4">
+            <article class="card project-card h-100">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Command Center Dashboards</h5>
+                <p class="card-text">
+                  Built dashboards with Google Maps tracking 1k+ field users.
+                  Improved allocation accuracy and reduced manual errors via optimized workflows.
+                </p>
+                <div class="mt-auto">
+                  <span class="badge bg-light text-dark border me-1">Google Maps</span>
+                  <span class="badge bg-light text-dark border me-1">Charts</span>
+                  <span class="badge bg-light text-dark border">Vue</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-md-4">
+            <article class="card project-card h-100">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Carzone — Used-Car Marketplace</h5>
+                <p class="card-text">
+                  Used-car marketplace with secure listings and search.
+                  Developed responsive UI and integrated with backend (Django, PostgreSQL).
+                </p>
+                <div class="mt-auto">
+                  <span class="badge bg-light text-dark border me-1">Django</span>
+                  <span class="badge bg-light text-dark border me-1">PostgreSQL</span>
+                  <span class="badge bg-light text-dark border">Responsive UI</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impact" class="py-5" style="background-color: var(--bg-soft);">
+      <div class="container">
+        <h2>Frontend Impact</h2>
+        <p class="section-subtitle">Measurable improvements and team enablement.</p>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <h6 class="text-uppercase text-muted">Reusable UI Kits</h6>
+                <p class="mb-0">
+                  Abstracted forms, tables, maps into composables and slots
+                  → cut duplicate code by <strong>35%</strong> and reduced dev effort by <strong>40%</strong>.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <h6 class="text-uppercase text-muted">Performance & UX</h6>
+                <p class="mb-0">
+                  Added lazy loading, route-splitting, skeleton loaders, optimistic UI and error states
+                  → achieved <strong>30%</strong> faster page loads and better perceived performance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <h6 class="text-uppercase text-muted">Quality Practices</h6>
+                <p class="mb-0">
+                  Introduced coding standards, PR templates, lint hooks, and UI testing norms
+                  → <strong>15%</strong> reduction in production bugs and fewer regressions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 text-center text-muted" style="font-size: 0.92rem;">
+          <strong>Achievements:</strong> Employee of the Month (multiple recognitions) · Coding Best Practices Workshop
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-5">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-subtitle">Let’s connect for frontend roles, collaboration, or product discussions.</p>
+
+        <div class="row justify-content-center">
+          <div class="col-md-7">
+            <div class="card contact-card shadow-sm border-0">
+              <div class="card-body text-center p-4">
+                <p class="mb-2">
+                  Email: <strong><a href="mailto:abhishekkumarkyp@gmail.com">abhishekkumarkyp@gmail.com</a></strong>
+                </p>
+                <p class="mb-2">
+                  Phone: <strong><a href="tel:+918800926750">+91 88009 26750</a></strong> ·
+                  <strong><a href="tel:+918178416815">+91 81784 16815</a></strong>
+                </p>
+                <p class="mb-3 text-muted">
+                  Location: Noida, India
+                </p>
+
+                <div class="d-flex flex-wrap justify-content-center gap-2">
+                  <a class="btn btn-primary" href="https://linkedin.com/in/abhishek-kumar-kyp" target="_blank" rel="noreferrer">LinkedIn</a>
+                  <a class="btn btn-outline-primary" href="https://github.com/Abhishekkumarkyp" target="_blank" rel="noreferrer">GitHub</a>
+                  <a class="btn btn-outline-dark" href="https://testbuddy.org.in" target="_blank" rel="noreferrer">Website</a>
+                </div>
+
+                <p class="text-muted mt-3 mb-0" style="font-size: 0.9rem;">
+                  Hobbies: Open Source · Building side products · Maps & dashboards · Continuous learning
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-light text-center">
+    <div class="container">
+      <p class="mb-0">© 2025 Abhishek Kumar. Built with HTML, CSS & Bootstrap.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
